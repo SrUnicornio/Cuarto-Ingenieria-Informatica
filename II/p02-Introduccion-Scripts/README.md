@@ -129,7 +129,7 @@ Script: [ej8-II.cs](./scripts/ej8-II.cs).
 
 9. _Mueve el cubo con las teclas de flecha arriba-abajo, izquierda-derecha a la velocidad speed.  Cada  uno  de  estos  ejes implican  desplazamientos  en  el  eje  vertical  y horizontal respectivamente. Mueve la esfera con las teclas w-s (movimiento vertical) a-d._
 
-Al no estar usando la propoción con el tiempo, los objetos se mueven extremadamente rápido.
+Al no estar usando la proporción con el tiempo, los objetos se mueven extremadamente rápido.
 
 Script: [ej9-II.cs](./scripts/ej9-II.cs).
 ![ejercicio9.gif](./gifs/ej9-II.gif).
@@ -169,7 +169,7 @@ Script: [ej12-II.cs](./scripts/ej12-II.cs).
 
 13. _Utilizar el eje “Horizontal” para girar el objetivo y que avance siempre en la dirección hacia adelante._ 
 
-[Fordward](https://docs.unity3d.com/ScriptReference/Transform-forward.html)     
+[Forward](https://docs.unity3d.com/ScriptReference/Transform-forward.html)     
 [Debug.DrawRay](https://docs.unity3d.com/ScriptReference/Debug.DrawRay.html) 
 
 Script: [ej13-II.cs](./scripts/ej13-II.cs).

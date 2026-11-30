@@ -58,7 +58,7 @@ Humanoide_Tipo2 : [Respuesta_Tipo2](./scripts/ej2/HumanoideTipo2.cs)
 * [Escudo](https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/mini-legion-lich-pbr-hp-polyart-91497)
 > Al escudo le di un nuevo material para identificar lot tipo 1 de los tipo 2
 [Base](./BaseShields/Shield_Diffuse.png)
-[Mmodificado](./BaseShields/Shield_Diffuse2.png)
+[Modificado](./BaseShields/Shield_Diffuse2.png)
 
 * Cuando el cubo colisione con un humanoide del tipo 2:
   * Las del tipo 1 van hacia un escudo del tipo 1.
@@ -80,14 +80,14 @@ Cubo: [Notificador3](./scripts/ej3/Notificador3.cs)
   * Los humanoides del grupo 1 se teletransportan a un escudo fijado.
   * Las humanoides del grupo 2 se orientan hacia un escudo fijado adicional se teletransportan.
 
-> Se usa una instancia de `ComportamientoHumanoide` pues si ya en este teng asignado los escudos a donde se dirigen simplemente le digo que de extra se haga un teletransporte cuando se toqeu el controlador requerido
+> Se usa una instancia de `ComportamientoHumanoide` pues si ya en este teng asignado los escudos a donde se dirigen simplemente le digo que de extra se haga un teletransporte cuando se toque el controlador requerido
 
 ![ejercicio4.gif](./gifs/ejercicio4.gif)   
 
 #### Ejercicio 5 <div id='cinco'/>
 
 > [!WARNING]  
-> Se han quitado los Humanoides para mejorar la visualizacion.
+> Se han quitado los Humanoides para mejorar la visualización.
 
 * Añadir una puntuación para el jugador: [ScoreManager](./scripts/ej5/ScoreManager.cs) [ShieldCollectible]((./scripts/ej5/ShieldCollectible.cs))
   * Los escudos de tipo 1 suman 5 puntos.
@@ -98,12 +98,12 @@ Cubo: [Notificador3](./scripts/ej3/Notificador3.cs)
 #### Ejercicio 6 <div id='seis'/>
 
 > [!WARNING]  
-> Se han quitado los Humanoides para mejorar la visualizacion.
+> Se han quitado los Humanoides para mejorar la visualización.
 
 * Interfaz que muestre la puntuación: 
 * Se hace soporte con [ScoreManager2](./scripts/ej6/ScoreManager2.cs) [UIManager](./scripts/ej6/UIManager.cs)
 
-Y un pueño cambio en el `ShieldCollectable` en el OnTiggerEnter() cambiamos de 
+Y un pequeño cambio en el `ShieldCollectable` en el OnTiggerEnter() cambiamos de 
 
 ```C#
 ScoreManager scoreManager = FindFirstObjectByType<ScoreManager>();
@@ -120,15 +120,15 @@ ScoreManager2 scoreManager = FindFirstObjectByType<ScoreManager2>();
 Las posibles mejoras son:
   * Mejorar la velocidad del cubo en 0.01
   * Mejorar los puntos ganados en 0.01
-  * Reducir el tiempo de restpawn de los escudos en 0.01
+  * Reducir el tiempo de respawn de los escudos en 0.01
 
-Para hacer esto posible se necestió que volvieran a aparecer los escudos.
+Para hacer esto posible se necesitó que volvieran a aparecer los escudos.
 * La lógica del respawn está en [ShieldRespawnManager](./scripts/ShieldRespawnManager.cs)
 
-Para la aparición de los nuevos textos se tocó el UIManager, así como el comportamiento de los humanoides al qeuidarse sobre los escudos no se reseteba el color al estar en OnTarget(), además se debió tocar el sistema de puntos pues hay potenciadores.
-* Archivos modificaods [UIManager2](./scripts/ej7/UIManager2.cs), [ComportamientoHumanoide](./scripts/ej7/ComportamientoHumanoide2.cs) y  [ScoreManager3](./scripts/ej7/ScoreManager3.cs)
+Para la aparición de los nuevos textos se tocó el UIManager, así como el comportamiento de los humanoides al quedarse sobre los escudos no se reseteaba el color al estar en OnTarget(), además se debió tocar el sistema de puntos pues hay potenciadores.
+* Archivos modificados [UIManager2](./scripts/ej7/UIManager2.cs), [ComportamientoHumanoide](./scripts/ej7/ComportamientoHumanoide2.cs) y  [ScoreManager3](./scripts/ej7/ScoreManager3.cs)
 
-Además de tenre un controlador para ello [GameManager ](./scripts/GameManager.cs)
+Además de tener un controlador para ello [GameManager ](./scripts/GameManager.cs)
 
 
 ![ejercicio7.gif](./gifs/ejercicio7.gif)   
@@ -136,13 +136,13 @@ Además de tenre un controlador para ello [GameManager ](./scripts/GameManager.c
 #### Ejercicio 8 <div id='ocho'/>
 
 * Escena:
-  * Humanoide_Tipo1 van a escudos_Tipo1 analogo a Humanoide_Tipo2 y escudos_Tipo2
-  * Los escudos se recolecatan, suman puntuación y reaparecen después de un tiempo en un sitio dentro del terreno, siempre y cuendo no este ahí el jugador, humanoides o ya exitea un escudo. 
+  * Humanoide_Tipo1 van a escudos_Tipo1 análogo a Humanoide_Tipo2 y escudos_Tipo2
+  * Los escudos se recolectan, suman puntuación y reaparecen después de un tiempo en un sitio dentro del terreno, siempre y cuando no este ahí el jugador, humanoides o ya exitea un escudo. 
   * Los Humanoides intentarán ir a por su escudo y si lo consiguen, cambian su color y permanecen en el escudo un tiempo hasta que este se teletransporta de nuevo. Los humanoides son más lento que el jugador.
   * Si todos los Humanoides llegan a sus escudos has perdido
 
 * Mecánicas:
-  * Logica en [GameManager2.cs](.scripts/GameManager2.cs) y [ShieldRespawnManager2](./scripts/ShieldRespawnManager2.cs)
+  * Lógica en [GameManager2.cs](.scripts/GameManager2.cs) y [ShieldRespawnManager2](./scripts/ShieldRespawnManager2.cs)
   * Para el resto se usó [ScoreManager4](./scripts/ej8/ScoreManager4.cs), [ScoreManagShieldCollectible4](./scripts/ej8/ShieldCollectible4.cs) y [UIManager3](./scripts/ej8/UIManager3.cs)
 
 ![ejercicio8.gif](./gifs/ejercicio8.gif)   

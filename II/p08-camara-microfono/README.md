@@ -21,7 +21,7 @@ p08-camara-microfono/
 ├── img/
 ├── src/
 │   ├── Camara.cs
-│   └── Recoder.cs
+│   └── Recorder.cs
 └── README.md
 ```
 
@@ -29,7 +29,7 @@ p08-camara-microfono/
 ### Configuración
 1. Crear un `Empty GameObject` llamado `Recorder`.
 2. Añadir un componente `AudioSource`.
-3. Asignar el script [Recoder.cs](./src/Recoder.cs).
+3. Asignar el script [Recorder.cs](./src/Recorder.cs).
 
 ### Controles
 - **R (mantener)** → Grabar  
@@ -48,8 +48,8 @@ p08-camara-microfono/
 | **P** | Parar cámara |
 | **X** | Capturar imagen |
 
-## Ejecucion
-### Auidios de ejemplo
+## Ejecución
+### Audios de ejemplo
 [katana](./audios/katana-370403.mp3)
 [relaxing-music](./audios/relaxing-music-viking-horn-12-116626.mp3)
 [sword-slash](./audios/sword-slash-315218.mp3)

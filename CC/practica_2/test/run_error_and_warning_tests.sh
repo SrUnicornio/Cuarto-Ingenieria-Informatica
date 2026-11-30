@@ -41,7 +41,7 @@ report_fail() {
   FAIL_COUNT=$((FAIL_COUNT + 1))
 }
 
-# check_case <descripcion> <patron> <exit_esperado> -- <comando...>
+# check_case <descripción> <patron> <exit_esperado> -- <comando...>
 # La salida (stdout+stderr) debe contener el patrón literal y el programa
 # debe terminar con el código de salida esperado.
 check_case() {
@@ -61,7 +61,7 @@ check_case() {
   fi
 }
 
-# check_count <descripcion> <patron> <n_esperado> <exit_esperado> -- <comando...>
+# check_count <descripción> <patron> <n_esperado> <exit_esperado> -- <comando...>
 # El patrón literal debe aparecer en EXACTAMENTE n líneas de la salida.
 check_count() {
   local description="$1"; shift

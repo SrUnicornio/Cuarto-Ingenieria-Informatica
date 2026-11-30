@@ -20,7 +20,7 @@ if [ ! -x "$BINARY" ]; then
   exit 1
 fi
 
-# check_case <descripcion> <patron_esperado_en_la_salida> <codigo_salida_esperado> -- <argumentos...>
+# check_case <descripción> <patron_esperado_en_la_salida> <codigo_salida_esperado> -- <argumentos...>
 check_case() {
   local description="$1"; shift
   local expected_pattern="$1"; shift

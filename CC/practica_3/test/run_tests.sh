@@ -43,7 +43,7 @@ report_fail() {
   FAIL_COUNT=$((FAIL_COUNT + 1))
 }
 
-# check_case <descripcion> <patron> <exit_esperado> -- <comando...>
+# check_case <descripción> <patron> <exit_esperado> -- <comando...>
 # La salida (stdout+stderr) debe contener el patrón literal y el programa
 # debe terminar con el código de salida esperado.
 check_case() {
@@ -81,7 +81,7 @@ Número de llamadas a funciones: $expected_calls"
   fi
 }
 
-# check_same_output <descripcion> <argumentos_a> -- <argumentos_b>
+# check_same_output <descripción> <argumentos_a> -- <argumentos_b>
 # Las dos invocaciones deben producir la misma salida (con exit 0).
 check_same_output() {
   local description="$1"; shift
