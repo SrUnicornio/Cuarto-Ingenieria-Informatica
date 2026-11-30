@@ -1,4 +1,4 @@
-## Introducción a scripts
+## Delegados y eventos
 * Álvaro Pérez Ramos
 * alu0101574042@ull.edu.es
 
