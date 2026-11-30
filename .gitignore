@@ -1,0 +1,31 @@
+# Binarios y compilación (C++)
+build/
+bin/
+obj/
+*.o
+*.out
+*.exe
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Unity (por si se añade algún proyecto completo)
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+
+# Entregas comprimidas
+*.zip
+*.tar.gz
+*.rar
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
